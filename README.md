@@ -42,5 +42,8 @@ World Bank / SBP / PBS → Power Query (ETL) → Excel → Power BI → R (corrp
 - Import Pass-Through Theory
 - Financial Repression (McKinnon & Shaw)
 
+### Power BI Dashboard 
+https://www.youtube.com/watch?v=3OYZur2oGUQ
+
 ### 💡 Skills Demonstrated
 `Power BI` `DAX` `Power Query` `ETL` `Excel` `Pivot Tables` `Pearson Correlation` `R` `corrplot` `Econometric Analysis` `Data Visualization`
